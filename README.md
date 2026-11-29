@@ -19,9 +19,9 @@ I build AI products and developer tools in Beijing. I’m also a PhD student in 
 ## Recent writing
 
 <!-- recent-writing:start -->
+- 2026-11-28 · [AI 给黎曼猜想交了卷，普通人还要学什么？](<https://guanlili.github.io/2026/11/28/riemann-hypothesis-ai/>)
 - 2026-11-22 · [Hydrogen、Carbon、Neon 都是些啥玩意？Gemini 4 元素周期表选型与省钱指南](<https://guanlili.github.io/2026/11/23/gemini-4-model-selection-and-cost/>)
 - 2026-11-22 · [Grok Bot Build Night 北京场笔记：当分享者不再只有研发和产品](<https://guanlili.github.io/2026/11/22/grok-bot-build-night-beijing-notes/>)
-- 2026-11-21 · [从数字分身到数字团队：我的 Grok Bot 工作实践](<https://guanlili.github.io/2026/11/21/grok-bot-digital-team/>)
 <!-- recent-writing:end -->
 
 ## About me
