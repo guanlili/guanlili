@@ -7,7 +7,7 @@ from urllib.parse import urlsplit
 import xml.etree.ElementTree as ET
 
 
-FEED_URL = "https://guanlili.github.io/feed.xml"
+FEED_URL = "https://lilipear.com/feed.xml"
 BLOG_HOST = urlsplit(FEED_URL).netloc
 README_PATH = Path(__file__).resolve().parents[1] / "README.md"
 START = "<!-- recent-writing:start -->"
