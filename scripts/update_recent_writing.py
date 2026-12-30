@@ -39,7 +39,7 @@ def recent_writing():
     newest = sorted(posts.items(), key=lambda post: post[1][0], reverse=True)[:POST_COUNT]
     for link, (date, title) in newest:
         title = re.sub(r"([\\\[\]*_~\x60])", r"\\\1", escape(title, quote=False))
-        lines.append(f"- {date.isoformat()} · [{title}](<{link}>)")
+        lines.append(f"- `{date.isoformat()}` · [{title}](<{link}>)")
     return "\n".join(lines)
 
 

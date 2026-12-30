@@ -11,27 +11,59 @@
 </p>
 
 <p align="center">
-  <a href="https://lilipear.com/portfolio/"><b>作品集</b></a> &nbsp;·&nbsp;
-  <a href="https://lilipear.com/"><b>梨园</b></a> &nbsp;·&nbsp;
-  <a href="https://lilipear.com/footprints/"><b>足迹</b></a> &nbsp;·&nbsp;
-  <a href="mailto:lovelose1921@vip.qq.com"><b>写信给我</b></a>
+  <a href="https://lilipear.com/portfolio/"><img src="./assets/nav-portfolio.svg" alt="作品集 Portfolio"></a>&nbsp;
+  <a href="https://lilipear.com/"><img src="./assets/nav-blog.svg" alt="梨园 Blog"></a>&nbsp;
+  <a href="https://lilipear.com/footprints/"><img src="./assets/nav-footprints.svg" alt="足迹 Footprints"></a>&nbsp;
+  <a href="mailto:lovelose1921@vip.qq.com"><img src="./assets/nav-email.svg" alt="写信给我 Email"></a>
 </p>
 
-### 代码写得越快，月底越算不清账
+### 正在打磨 · Featured
 
-同时开着几个 AI 会话写代码，到了验收那天，怎么说清每个需求做了什么、花了多少时间？
+<table>
+  <tr>
+    <td>
+      <strong><a href="https://github.com/guanlili/devledger">devledger</a></strong> &nbsp;·&nbsp; <sub>AI 研发自动账本 · Agent Skill</sub>
+      <br><br>
+      <em>代码写得越快，月底越算不清账。</em><br>
+      同时开着几个 AI 会话写代码，到了验收那天，怎么说清每个需求做了什么、花了多少时间？每次会话结束，<code>devledger</code> 自动把改动与预估工时记进 GitHub Projects；月底一条命令就能导出客户可验收的工时表。
+      <br><br>
+      <a href="https://github.com/guanlili/devledger">查看仓库 →</a> &nbsp;·&nbsp; <a href="https://lilipear.com/2026/12/02/devledger-ai-delivery-ledger/">读开发手记 →</a>
+    </td>
+  </tr>
+</table>
 
-我写了 **[devledger](https://github.com/guanlili/devledger)**。每次会话结束，它把改动和预估工时记进 GitHub。月底，一条命令就能导出工时表。[读开发手记 →](https://lilipear.com/2026/12/02/devledger-ai-delivery-ledger/)
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <strong><a href="https://github.com/guanlili/lili-full-stack">lili-full-stack</a></strong><br>
+      <sub>FastAPI · React · 交付脚手架</sub><br><br>
+      面向 AI 驱动开发的全栈项目模板，开箱自带鉴权、测试与自动化部署。<br><br>
+      <a href="https://github.com/guanlili/lili-full-stack/generate">使用模板 →</a>
+    </td>
+    <td width="33%" valign="top">
+      <strong><a href="https://github.com/guanlili/ai-pr-review">ai-pr-review</a></strong><br>
+      <sub>GitHub Action · Multi-LLM</sub><br><br>
+      并行调用三路独立 AI 审查代码，自动去重汇总为一条清晰的 PR Review。<br><br>
+      <a href="https://github.com/guanlili/ai-pr-review#快速开始">快速接入 →</a>
+    </td>
+    <td width="33%" valign="top">
+      <strong><a href="https://github.com/guanlili/ai-life-hotpot">AI 人生火锅</a></strong><br>
+      <sub>Hackathon · 互动实验</sub><br><br>
+      一场黑客松作品——你以为自己在配一锅火锅，其实是在构建自己的人生故事。<br><br>
+      <a href="https://github.com/guanlili/ai-life-hotpot">去尝一口 →</a>
+    </td>
+  </tr>
+</table>
 
-### 最近写在梨园
+### 最近写在梨园 · Recent Writing
 
 <!-- recent-writing:start -->
-- 2026-12-29 · [在「大汇报时代」留下自己的代表作：五道口产品观察七周年年会听后记](<https://lilipear.com/2026/12/29/wudaokou-product-forum-2026/>)
-- 2026-12-22 · [2026 年末，ChatGPT 写给我的一封信](<https://lilipear.com/2026/12/22/letter-from-chatgpt/>)
-- 2026-12-20 · [把大模型搬下云端，Local AI 省的是谁的时间？](<https://lilipear.com/2026/12/20/local-ai-beijing-meetup/>)
+- `2026-12-29` · [在「大汇报时代」留下自己的代表作：五道口产品观察七周年年会听后记](<https://lilipear.com/2026/12/29/wudaokou-product-forum-2026/>)
+- `2026-12-22` · [2026 年末，ChatGPT 写给我的一封信](<https://lilipear.com/2026/12/22/letter-from-chatgpt/>)
+- `2026-12-20` · [把大模型搬下云端，Local AI 省的是谁的时间？](<https://lilipear.com/2026/12/20/local-ai-beijing-meetup/>)
 <!-- recent-writing:end -->
 
-### 合上电脑之后
+### 合上电脑之后 · Footprints
 
 我喜欢拍照、逛博物馆，把走过的地方记在[一张地图](https://lilipear.com/footprints/)上。
 
@@ -44,9 +76,11 @@
 <details>
 <summary>更多关于我 · About me</summary>
 
-I’m Li Li, a PhD student in Beijing researching large language models and agents. I build AI products and developer tools, from a [FastAPI and React starter](https://github.com/guanlili/lili-full-stack) to a [GitHub Action](https://github.com/guanlili/ai-pr-review) that combines three independent AI code reviews into one.
+<br>
 
-我从测试开发起步，后来做过全栈开发和项目管理。我喜欢从一个小版本开始验证想法，再把工具做得让没参与开发的人也能上手。
+I’m Li Li, a PhD student in Beijing researching large language models and agents, building AI products and developer tools.
+
+我从测试开发起步，后来做过全栈开发和项目管理。我喜欢从一个小版本开始验证想法，再把工具做得让没参与开发的人也能顺手用起来。
 
 以前的梦想是养一只熊猫。可行性很低，意愿很稳定。
 
