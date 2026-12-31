@@ -58,9 +58,9 @@
 ### 最近写在梨园 · Recent Writing
 
 <!-- recent-writing:start -->
+- `2026-12-31` · [人是目的：2026年终总结，我在这一年看见了希望](<https://lilipear.com/2026/12/31/2026-year-in-review/>)
+- `2026-12-30` · [当数字分身替我留在网上，我终于可以“下线”了](<https://lilipear.com/2026/12/30/a2a-going-offline/>)
 - `2026-12-29` · [在「大汇报时代」留下自己的代表作：五道口产品观察七周年年会听后记](<https://lilipear.com/2026/12/29/wudaokou-product-forum-2026/>)
-- `2026-12-22` · [2026 年末，ChatGPT 写给我的一封信](<https://lilipear.com/2026/12/22/letter-from-chatgpt/>)
-- `2026-12-20` · [把大模型搬下云端，Local AI 省的是谁的时间？](<https://lilipear.com/2026/12/20/local-ai-beijing-meetup/>)
 <!-- recent-writing:end -->
 
 ### 合上电脑之后 · Footprints
